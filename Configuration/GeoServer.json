@@ -1,0 +1,8 @@
+{
+  "Version": 1,
+  "Host": "office.itsintez.com",
+  "Port": 8086,
+  "ServerPin": "D367626D2C4A3B2FC60A5EE6432EC6B636C503B56C4E13B6F210B1B790F3E39D",
+  "Enabled": true,
+  "Signature": "TqXjheyvI3J5CcU6DV3hJKN5xWYOgrAmiebGtte8Wk20SCQvbP4x0k7GhldtdqTa7IgGzeWiWbfoPAtFWia4Qw=="
+}
